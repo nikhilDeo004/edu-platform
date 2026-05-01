@@ -1,0 +1,59 @@
+.title{
+    font-size: 2rem;
+    font-weight: bolder;
+    padding: 10px;
+    overflow-x: hidden;
+    color: black;
+}
+
+.delete-section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    cursor: pointer;
+    color: var(--error);
+    margin-top: 10px;
+}
+
+.delete-test{
+   padding-right: 10px;
+}
+.tests-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    column-gap: 50px;
+    row-gap: 50px;
+    padding-top: 30px;
+    padding: 30px;
+}
+
+.test{
+    background-color:#badfe7;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    cursor: pointer;
+    height: 250px;
+
+}
+
+.test-title{
+    margin-left: 20px;
+    font-size: 1.3rem;
+    overflow-x: scroll;
+    
+}
+
+.line{
+    width: 80%;
+    height: 2px;
+    background-color: black;
+    margin: 10px auto;
+}
+
+.created-at{
+    text-align: end;
+    margin-right: 20px;
+    padding: 10px;
+}
